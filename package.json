@@ -22,7 +22,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@actual-app/api": "^26.11.0",
+    "@actual-app/api": "^26.12.0",
     "axios": "^1.21.1",
     "dotenv": "^18.0.10",
     "ejs": "^7.0.2",
