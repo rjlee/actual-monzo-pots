@@ -23,7 +23,7 @@ async function runSync({ verbose = false, useLogger = false } = {}) {
   const mappingPath = path.join(absDataDir, 'mapping.json');
 
   // Load or initialize mapping entries
-  let mapping = [];
+  let mapping;
   try {
     const data = fs.readFileSync(mappingPath, 'utf8');
     mapping = JSON.parse(data);
