@@ -1,4 +1,3 @@
-/* eslint-env browser */
 // Global config passed from server-side EJS
 const uiConfig = window.__UI_CONFIG || {};
 const configuredBasePath =
