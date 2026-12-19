@@ -1,3 +1,11 @@
+## [1.2.1](https://github.com/rjlee/actual-monzo-pots/compare/v1.2.0...v1.2.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([8e3b6bc](https://github.com/rjlee/actual-monzo-pots/commit/8e3b6bc701b59ad5b0c880ff6733600a14a93936))
+* resolve ESLint 10 violations ([0f99645](https://github.com/rjlee/actual-monzo-pots/commit/0f996457c7694383f26e5614bc13cb4cb075f69c))
+
 # [1.2.0](https://github.com/rjlee/actual-monzo-pots/compare/v1.1.0...v1.2.0) (2025-12-30)
 
 
